@@ -18,7 +18,12 @@ export default function GlobalNotFound() {
   const en = getStrings("en");
 
   return (
-    <html lang="ar" dir="rtl" suppressHydrationWarning>
+    <html
+      lang="ar"
+      dir="rtl"
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+    >
       <head>
         <meta name="theme-color" content="#05070a" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />

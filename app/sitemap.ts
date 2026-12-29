@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
-import { SITE_CONFIG } from "@/data/site";
+import { PROJECTS } from "@/data/projects";
+import { getProjectPath, SITE_CONFIG } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const arUrl = SITE_CONFIG.siteUrl;
   const enUrl = `${SITE_CONFIG.siteUrl}/en`;
 
-  return [
+  const baseEntries: MetadataRoute.Sitemap = [
     {
       url: arUrl,
       changeFrequency: "weekly",
@@ -31,4 +32,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     },
   ];
+
+  const projectEntries: MetadataRoute.Sitemap = PROJECTS.flatMap((project) => {
+    const arProj = `${SITE_CONFIG.siteUrl}${getProjectPath("ar", project.id)}`;
+    const enProj = `${SITE_CONFIG.siteUrl}${getProjectPath("en", project.id)}`;
+    const alternates = {
+      languages: {
+        ar: arProj,
+        en: enProj,
+        "x-default": arProj,
+      },
+    };
+    return [
+      {
+        url: arProj,
+        changeFrequency: "monthly" as const,
+        priority: 0.8,
+        alternates,
+      },
+      {
+        url: enProj,
+        changeFrequency: "monthly" as const,
+        priority: 0.8,
+        alternates,
+      },
+    ];
+  });
+
+  return [...baseEntries, ...projectEntries];
 }

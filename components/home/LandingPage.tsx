@@ -23,7 +23,7 @@ export function LandingPage({ lang }: { lang: Lang }) {
       <HeroSection s={s} />
       <ClientsSection s={s} />
       <ServicesSection s={s} />
-      <WorkSection s={s} />
+      <WorkSection s={s} lang={lang} />
       <ProcessSection s={s} />
       <WhySection s={s} />
       <IndustriesSection s={s} />

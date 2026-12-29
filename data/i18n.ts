@@ -73,6 +73,23 @@ export interface SiteStrings {
   workView: string;
   workEmpty: string;
 
+  pjBack: string;
+  pjGalleryLabel: string;
+  pjImagesWord: string;
+  pjZoomHint: string;
+  pjPrev: string;
+  pjNext: string;
+  pjClose: string;
+  pjPrevImg: string;
+  pjNextImg: string;
+  pjZoomIn: string;
+  pjZoomOut: string;
+  pjOpenExternal: string;
+  pjCtaTitle: string;
+  pjCtaDesc: string;
+  pjCtaBtn: string;
+  pjSeoDescPrefix: string;
+
   blogBadge: string;
   blogTitle: string;
   blogDesc: string;
@@ -252,6 +269,24 @@ export const STRINGS: Record<Lang, SiteStrings> = {
     workView: "View project",
     workEmpty:
       "No projects yet. Add them from data/projects.ts.",
+
+    pjBack: "Back to projects",
+    pjGalleryLabel: "Project gallery",
+    pjImagesWord: "images",
+    pjZoomHint: "Click any image to zoom in",
+    pjPrev: "Previous project",
+    pjNext: "Next project",
+    pjClose: "Close",
+    pjPrevImg: "Previous image",
+    pjNextImg: "Next image",
+    pjZoomIn: "Zoom in",
+    pjZoomOut: "Zoom out",
+    pjOpenExternal: "Visit live project",
+    pjCtaTitle: "Want results like this for your brand?",
+    pjCtaDesc:
+      "Talk to our growth team and let’s plan your next winning campaign.",
+    pjCtaBtn: "Start your project",
+    pjSeoDescPrefix: "Complete visual showcase for",
 
     blogBadge: "Insights",
     blogTitle: "Growth ideas, tested in the field.",
@@ -529,6 +564,24 @@ export const STRINGS: Record<Lang, SiteStrings> = {
       "نماذج مختارة من الهويات البصرية والحملات الإعلانية وتجارب المتاجر الإلكترونية التي أنجزناها لعملائنا الطموحين.",
     workView: "عرض المشروع",
     workEmpty: "لا توجد مشاريع بعد.",
+
+    pjBack: "العودة إلى الأعمال",
+    pjGalleryLabel: "معرض صور المشروع",
+    pjImagesWord: "صور",
+    pjZoomHint: "اضغط على أي صورة للتكبير والعرض الكامل",
+    pjPrev: "المشروع السابق",
+    pjNext: "المشروع التالي",
+    pjClose: "إغلاق",
+    pjPrevImg: "الصورة السابقة",
+    pjNextImg: "الصورة التالية",
+    pjZoomIn: "تكبير",
+    pjZoomOut: "تصغير",
+    pjOpenExternal: "زيارة رابط المشروع",
+    pjCtaTitle: "هل تريد نتائج مماثلة لعلامتك؟",
+    pjCtaDesc:
+      "تحدّث مع فريق النمو لدينا لنخطّط لحملتك الناجحة القادمة.",
+    pjCtaBtn: "ابدأ مشروعك الآن",
+    pjSeoDescPrefix: "معرض الصور الكامل لمشروع",
 
     blogBadge: "المدوّنة",
     blogTitle: "أفكار نمو مجرَّبة على أرض الواقع.",

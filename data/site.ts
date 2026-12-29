@@ -24,6 +24,10 @@ export function getLocalePath(lang: Lang): string {
   return lang === SITE_CONFIG.defaultLang ? "/" : `/${lang}`;
 }
 
+export function getProjectPath(lang: Lang, slug: string): string {
+  return `/${lang}/projects/${encodeURIComponent(slug)}`;
+}
+
 export function getOtherLang(lang: Lang): Lang {
   return lang === "ar" ? "en" : "ar";
 }

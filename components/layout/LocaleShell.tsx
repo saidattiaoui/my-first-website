@@ -25,6 +25,7 @@ export function LocaleShell({
     <html
       lang={lang}
       dir={lang === "ar" ? "rtl" : "ltr"}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <head>

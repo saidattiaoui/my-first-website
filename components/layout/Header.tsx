@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { getStrings } from "@/data/i18n";
 import {
   getLocalePath,
@@ -16,7 +17,11 @@ export function Header({ lang }: { lang: Lang }) {
   const s = getStrings(lang);
   const home = getLocalePath(lang);
   const other = getOtherLang(lang);
-  const otherHref = getLocalePath(other);
+  const pathname = usePathname() || "";
+  const projectMatch = pathname.match(/^\/(?:ar|en)\/projects\/([^/]+)\/?$/);
+  const otherHref = projectMatch
+    ? `/${other}/projects/${projectMatch[1]}`
+    : getLocalePath(other);
   const waUrl = getWhatsAppUrl();
 
   const [scrolled, setScrolled] = useState(false);

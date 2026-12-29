@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import type { ProjectItem } from "@/data/projects";
+import { getProjectPath, type Lang } from "@/data/site";
 import { ArrowIcon } from "@/components/icons/Icons";
 
 const SPEED = 55; // px per second (exact match with original main.js)
@@ -9,27 +11,34 @@ const SPEED = 55; // px per second (exact match with original main.js)
 interface WorkMarqueeProps {
   projects: ProjectItem[];
   viewLabel: string;
+  lang: Lang;
 }
 
 function ProjectCard({
   project,
   index,
   viewLabel,
+  lang,
   eager,
   hidden,
 }: {
   project: ProjectItem;
   index: number;
   viewLabel: string;
+  lang: Lang;
   eager: boolean;
   hidden?: boolean;
 }) {
   const num = String(index + 1).padStart(2, "0");
-  const isExternal =
-    Boolean(project.link) && /^https?:\/\//i.test(project.link || "");
+  const href = getProjectPath(lang, project.id);
 
-  const inner = (
-    <>
+  return (
+    <Link
+      href={href}
+      className="pj"
+      aria-hidden={hidden || undefined}
+      tabIndex={hidden ? -1 : undefined}
+    >
       <img
         src={project.image}
         width={project.width}
@@ -46,44 +55,18 @@ function ProjectCard({
         ) : (
           <h3>{project.title}</h3>
         )}
-        {project.link && (
-          <span className="pj-go">
-            <span>{viewLabel}</span>
-            <i>
-              <ArrowIcon />
-            </i>
-          </span>
-        )}
+        <span className="pj-go">
+          <span>{viewLabel}</span>
+          <i>
+            <ArrowIcon />
+          </i>
+        </span>
       </span>
-    </>
-  );
-
-  if (project.link) {
-    return (
-      <a
-        href={project.link}
-        className="pj"
-        {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-        aria-hidden={hidden || undefined}
-        tabIndex={hidden ? -1 : undefined}
-      >
-        {inner}
-      </a>
-    );
-  }
-
-  return (
-    <div
-      className="pj"
-      aria-hidden={hidden || undefined}
-      tabIndex={hidden ? -1 : undefined}
-    >
-      {inner}
-    </div>
+    </Link>
   );
 }
 
-export function WorkMarquee({ projects, viewLabel }: WorkMarqueeProps) {
+export function WorkMarquee({ projects, viewLabel, lang }: WorkMarqueeProps) {
   const wmRef = useRef<HTMLDivElement>(null);
   const track1Ref = useRef<HTMLDivElement>(null);
   const track2Ref = useRef<HTMLDivElement>(null);
@@ -190,6 +173,7 @@ export function WorkMarquee({ projects, viewLabel }: WorkMarqueeProps) {
               project={p}
               index={i}
               viewLabel={viewLabel}
+              lang={lang}
               eager={i < 2}
             />
           ))}
@@ -205,6 +189,7 @@ export function WorkMarquee({ projects, viewLabel }: WorkMarqueeProps) {
                 project={project}
                 index={originalIndex}
                 viewLabel={viewLabel}
+                lang={lang}
                 eager={false}
                 hidden
               />
