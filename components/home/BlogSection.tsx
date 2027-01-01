@@ -8,7 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
  * when there are no published posts.
  */
 export function BlogSection({ s }: { s: SiteStrings }) {
-  if (POSTS.length === 0) return null;
+  if (POSTS.length === 0 || s.langSwitch !== "English") return null;
 
   return (
     <section className="sec" id="blog">

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { PROJECTS } from "@/data/projects";
+import { POSTS } from "@/data/posts";
 import { getProjectPath, SITE_CONFIG } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -63,5 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...baseEntries,
     { url: `${SITE_CONFIG.siteUrl}/travel-marketing`, changeFrequency: "monthly", priority: 0.9 },
     ...projectEntries,
+    { url: `${SITE_CONFIG.siteUrl}/blog`, changeFrequency: "weekly", priority: 0.7 },
+    ...POSTS.map((p) => ({ url: `${SITE_CONFIG.siteUrl}/blog/${p.slug}`, lastModified: p.date })),
   ];
 }
