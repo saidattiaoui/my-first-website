@@ -14,7 +14,7 @@ export function Footer({ lang }: { lang: Lang }) {
   const home = getLocalePath(lang);
   const prefix = home === "/" ? "" : home;
   const waUrl = getWhatsAppUrl();
-  const year = 2026;
+  const year = 2027;
 
   return (
     <footer className="ftr">
@@ -22,9 +22,18 @@ export function Footer({ lang }: { lang: Lang }) {
         <div className="ftr-grid">
           <div>
             <img
-              className="logo logo-default"
+              className="logo logo-dark"
               src={SITE_CONFIG.logoSrc}
-              width={72}
+              width={112}
+              height={36}
+              alt={s.brand}
+              loading="lazy"
+              decoding="async"
+            />
+            <img
+              className="logo logo-light"
+              src={"/images/adfy-light.svg"}
+              width={112}
               height={36}
               alt={s.brand}
               loading="lazy"
@@ -49,14 +58,6 @@ export function Footer({ lang }: { lang: Lang }) {
                 <li key={label}>
                   <a href={`${prefix}#${AGENCY_ANCHORS[idx]}`}>{label}</a>
                 </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h3>{s.fH3}</h3>
-            <ul>
-              {s.fL3.map((label) => (
-                <li key={label}>{label}</li>
               ))}
             </ul>
           </div>

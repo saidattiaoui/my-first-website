@@ -1,0 +1,19 @@
+.page { padding-top: 130px; padding-bottom: 80px; }
+.page section { margin-bottom: 80px; }
+.page h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.35; max-width: 18ch; }
+.page h2 { font-size: 1.8rem; margin-bottom: 24px; }
+.lead { margin: 16px 0 24px; max-width: 50ch; }
+.posts { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 48px; }
+.post { aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 24px; color: #fff; border-radius: 160px 160px 16px 16px; }
+.post strong { font-size: 2rem; }
+.post small { border-top: 1px solid #ffffff55; padding-top: 12px; }
+.umrah { background: linear-gradient(#0d5c4d, #04211c); }
+.hajj { background: linear-gradient(#6b5320, #1d1606); }
+.trip { background: linear-gradient(#14639b, #061f38); }
+.posts figcaption { text-align: center; margin-top: 10px; color: var(--mut); }
+.list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.list dt { font-weight: 700; font-size: 1.2rem; }
+.list dd { color: var(--mut); }
+.faq { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.end { margin-top: 32px; }

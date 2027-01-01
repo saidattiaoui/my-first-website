@@ -59,5 +59,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ];
   });
 
-  return [...baseEntries, ...projectEntries];
+  return [
+    ...baseEntries,
+    { url: `${SITE_CONFIG.siteUrl}/travel-marketing`, changeFrequency: "monthly", priority: 0.9 },
+    ...projectEntries,
+  ];
 }

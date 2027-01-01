@@ -1445,7 +1445,7 @@ a.pj:hover .pj-go i {
 }
 .ftr-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr 1.1fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
   gap: 32px;
 }
 .ftr img {
@@ -1969,9 +1969,6 @@ html[data-theme="light"] .nav ul a:hover {
 html[data-theme="light"] .lang:hover,
 html[data-theme="light"] .theme-toggle:hover {
   background: rgba(79, 122, 0, 0.08);
-}
-html[data-theme="light"] .logo-default {
-  filter: brightness(0);
 }
 html[data-theme="light"] .marq img {
   filter: brightness(0);
@@ -2596,3 +2593,7 @@ html[data-theme="light"] .pj-pill {
     height: 40px;
   }
 }
+
+.brand img.logo-light,.ftr img.logo-light{display:none}
+html[data-theme="light"] .brand img.logo-dark,html[data-theme="light"] .ftr img.logo-dark{display:none}
+html[data-theme="light"] .brand img.logo-light,html[data-theme="light"] .ftr img.logo-light{display:block}

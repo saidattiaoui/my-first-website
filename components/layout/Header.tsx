@@ -77,9 +77,18 @@ export function Header({ lang }: { lang: Lang }) {
       <div className="hdr-in glass">
         <Link className="brand" href={home} aria-label={s.brand}>
           <img
-            className="logo logo-default"
+            className="logo logo-dark"
             src={SITE_CONFIG.logoSrc}
-            width={72}
+            width={112}
+            height={36}
+            alt={s.brand}
+            loading="eager"
+            decoding="async"
+          />
+          <img
+            className="logo logo-light"
+            src={"/images/adfy-light.svg"}
+            width={112}
             height={36}
             alt={s.brand}
             loading="eager"

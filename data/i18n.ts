@@ -150,7 +150,7 @@ export const STRINGS: Record<Lang, SiteStrings> = {
   en: {
     brand: "Adfy Media",
     seoTitle:
-      "Adfy Media — Performance-Driven Digital Growth Agency | Morocco & GCC",
+      "Digital Marketing Agency in Morocco & GCC | Adfy Media",
     seoDesc:
       "Adfy Media engineers high-ROAS advertising campaigns, high-converting creative content and e-commerce conversion systems across Morocco and the GCC. We turn ad spend into measurable growth.",
     skip: "Skip to content",
@@ -168,7 +168,7 @@ export const STRINGS: Record<Lang, SiteStrings> = {
     ],
     navCta: "Let’s grow your business",
 
-    heroBadge: "Performance-driven digital growth agency — 2026",
+    heroBadge: "Digital marketing agency in Morocco & the GCC",
     heroT1: "We turn your ad spend into",
     heroHl1: "exceptional,",
     heroHl2: "measurable growth.",
@@ -447,9 +447,9 @@ export const STRINGS: Record<Lang, SiteStrings> = {
   ar: {
     brand: "أدفي ميديا",
     seoTitle:
-      "أدفي ميديا | Adfy Media — وكالة نمو رقمي قائمة على الأداء في المغرب والخليج",
+      "وكالة تسويق رقمي في المغرب والخليج | أدفي ميديا",
     seoDesc:
-      "أدفي ميديا وكالة تسويق رقمي تبني حملات إعلانية عالية العائد (ROAS) ومحتوى إبداعياً عالي التحويل ومتاجر إلكترونية محسّنة في المغرب ودول الخليج. نحوّل إنفاقك الإعلاني إلى نمو قابل للقياس.",
+      "وكالة تسويق رقمي في المغرب: إعلانات فيسبوك وجوجل وتيك توك، متاجر إلكترونية وتصميم هوية بصرية. احجز استشارة مجانية.",
     skip: "انتقل إلى المحتوى",
     menu: "القائمة",
     themeLabel: "تبديل الوضع الليلي / النهاري",
@@ -458,21 +458,21 @@ export const STRINGS: Record<Lang, SiteStrings> = {
     nav: [
       { id: "services", label: "خدماتنا" },
       { id: "work", label: "أعمالنا" },
-      { id: "process", label: "منهجيتنا" },
+      { id: "process", label: "طريقة عملنا" },
       { id: "industries", label: "القطاعات" },
       { id: "about", label: "من نحن" },
       { id: "contact", label: "تواصل معنا" },
     ],
-    navCta: "لنُنمِّ مشروعك",
+    navCta: "ابدأ مشروعك",
 
-    heroBadge: "وكالة نمو رقمي قائمة على الأداء — 2026",
-    heroT1: "نحوّل ميزانيتك الإعلانية إلى",
-    heroHl1: "نموٍّ استثنائي",
-    heroHl2: "قابل للقياس.",
+    heroBadge: "وكالة تسويق رقمي في المغرب والخليج",
+    heroT1: "إعلانات تجلب لك",
+    heroHl1: "زبائن",
+    heroHl2: "ومبيعات.",
     heroDesc:
-      "نخطّط حملات تسويقية دقيقة، ونصنع محتوى إعلانياً عالي التحويل، ونحلّل البيانات بعناية لنرفع عائدك على الإنفاق الإعلاني (ROAS) ونبني لأعمالك نمواً مستداماً.",
-    heroCta1: "تحدّث مع خبير نمو",
-    heroCta2: "استكشف أعمالنا",
+      "نصمّم إعلاناتك ومتجرك، ونتابع النتائج يومياً حتى تعرف ماذا ربحت من كل درهم.",
+    heroCta1: "احجز استشارة مجانية",
+    heroCta2: "شاهد أعمالنا",
     heroImgAlt:
       "تصميم ثلاثي الأبعاد مستقبلي لشعار أدفي ميديا بإضاءة خضراء متوهجة",
     platforms: "منصات إعلانية معتمدة",
@@ -488,8 +488,8 @@ export const STRINGS: Record<Lang, SiteStrings> = {
       ["4.8x", "ذروة كفاءة الحملات (ROAS)"],
     ],
 
-    simTag: "محاكي التحويل",
-    simTitle: "قدّر نموّ أعمالك",
+    simTag: "حاسبة المبيعات",
+    simTitle: "احسب مبيعاتك المتوقعة",
     simDesc:
       "حرّك المؤشر لتحديد ميزانيتك الإعلانية الشهرية، وشاهد الإيرادات المتوقعة مع أدفي ميديا.",
     simBudget: "الميزانية الإعلانية الشهرية",
@@ -504,13 +504,13 @@ export const STRINGS: Record<Lang, SiteStrings> = {
     clientAlt: "شعار عميل",
 
     svcBadge: "خبرتنا",
-    svcTitle: "الإعلان وحده لا يكفي للنمو.",
+    svcTitle: "الإعلان وحده لا يكفي.",
     svcDesc:
-      "الإعلان الناجح يحتاج إلى محتوى مقنع وتجربة عميل سلسة. لذلك نبني منظومة نمو متكاملة تغطي مسار التسويق بالكامل، لا مجرد حملات إعلانية منفصلة.",
+      "لكي تبيع، تحتاج إعلاناً جذاباً وموقعاً يسهل الشراء منه. نحن نهتم بالاثنين.",
     svc: [
       {
         tag: "الأداء",
-        title: "الإعلانات الرقمية والوصول المربح للجمهور",
+        title: "إعلانات فيسبوك وجوجل وتيك توك",
         description:
           "نخطّط حملات إعلانية مبنية على البيانات ونُطلقها ونحسّنها لرفع العائد على الإنفاق (ROAS) وخفض تكلفة اكتساب العميل (CAC) عبر ميتا وجوجل وتيك توك وسناب شات.",
         metricValue: "4.82x",
@@ -518,7 +518,7 @@ export const STRINGS: Record<Lang, SiteStrings> = {
       },
       {
         tag: "التحويل",
-        title: "المتاجر الإلكترونية وتحسين معدل التحويل",
+        title: "متاجر إلكترونية تبيع أكثر",
         description:
           "نصمّم رحلات شراء سلسة ترفع متوسط قيمة الطلب وتزيد إتمام عمليات الدفع، على منصات مخصّصة فائقة السرعة.",
         metricValue: "+42%",
@@ -590,19 +590,19 @@ export const STRINGS: Record<Lang, SiteStrings> = {
     blogAll: "عرض كل المقالات",
     blogEmpty: "لا توجد مقالات بعد.",
 
-    procBadge: "كيف نعمل",
+    procBadge: "طريقة عملنا",
     procTitle: "عملية دقيقة. نتائج استثنائية.",
     procDesc:
       "نُلغي التخمين ونمنح كل قرار قيمة قابلة للقياس، فتتحوّل ميزانيتك الإعلانية من تكلفة إلى استثمار مربح قابل للتوسّع.",
     procCta: "احجز جلسة استراتيجية",
     proc: [
       {
-        title: "التدقيق الرقمي ودراسة السوق",
+        title: "فهم مشروعك",
         description:
           "جلسة اكتشاف معمّقة نحلّل فيها المنافسين وسلوك جمهورك ومزايا منتجك التنافسية.",
       },
       {
-        title: "هندسة مسار التحويل",
+        title: "وضع خطة الإعلان",
         description:
           "استراتيجية إعلانية متكاملة تشمل الأفكار الجاذبة والميزانيات التقديرية وخطط الإطلاق على المنصات.",
       },
@@ -634,7 +634,7 @@ export const STRINGS: Record<Lang, SiteStrings> = {
           "لا نعتمد على الافتراضات أو الحظ. تخضع كل حملة لاختبارات A/B صارمة لفهم سلوك المستهلك الحقيقي.",
       },
       {
-        title: "نهج العائد أولاً",
+        title: "المبيعات أولاً",
         description:
           "الإعجابات والمشاهدات لا تسدّد الفواتير. مؤشرات نجاحنا هي الطلبات والحجوزات والربحية الفعلية.",
       },
@@ -709,9 +709,9 @@ export const STRINGS: Record<Lang, SiteStrings> = {
     rosterCta: "انضم إلى عملائنا",
 
     ctaBadge: "نستقبل مشاريع جديدة هذا الربع",
-    ctaTitle: "لديك منتج رائع؟ لنجعله حديث الجميع.",
+    ctaTitle: "لديك منتج جيد؟ لنعرّف الناس به.",
     ctaDesc:
-      "احجز استشارة استراتيجية مجانية مدتها 30 دقيقة. سنحلّل حملاتك الحالية، ونكشف فرص النمو الضائعة، ونضع خطة عمل واضحة تنقل مشروعك إلى مستوى أعلى من الأرباح.",
+      "احجز استشارة مجانية لمدة 30 دقيقة. نراجع إعلاناتك ونقترح عليك خطوات واضحة.",
     cta1: "احجز استشارتك المجانية",
     cta2: "تواصل عبر واتساب",
 
