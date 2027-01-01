@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import s from "../blog.module.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { POSTS } from "@/data/posts";
-import { getWhatsAppUrl, SITE_CONFIG } from "@/data/site";
+import { SITE_CONFIG } from "@/data/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -43,21 +44,17 @@ export default async function PostPage({ params }: Props) {
           mainEntityOfPage: `${SITE_CONFIG.siteUrl}/blog/${post.slug}`,
         }}
       />
-      <article style={{ maxWidth: 700, lineHeight: 2 }}>
+      <article className={s.article}>
         <h1>{post.title}</h1>
-        <p>{post.excerpt}</p>
+        <p className={s.lead}>{post.excerpt}</p>
+        <img className={s.cover} src={post.image} alt={post.title} width={800} height={450} />
         {post.sections.map(([heading, text]) => (
-          <section key={heading} style={{ marginTop: 32 }}>
+          <section key={heading} className={s.box}>
             <h2>{heading}</h2>
             <p>{text}</p>
           </section>
         ))}
-        <p style={{ marginTop: 40 }}>
-          <a className="btn btn-pri" href={getWhatsAppUrl()} target="_blank" rel="noopener noreferrer">
-            ناقش مشروعك معنا
-          </a>
-        </p>
-        <p><Link href="/blog">كل المقالات</Link></p>
+        <p className={s.back}><Link href="/blog">العودة إلى كل المقالات</Link></p>
       </article>
     </main>
   );
