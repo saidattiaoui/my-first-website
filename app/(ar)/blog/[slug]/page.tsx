@@ -31,7 +31,7 @@ export default async function PostPage({ params }: Props) {
   if (!post) notFound();
 
   return (
-    <main id="main" className="wrap" style={{ paddingTop: 130, paddingBottom: 80 }}>
+    <main id="main">
       <JsonLd
         data={{
           "@context": "https://schema.org",
